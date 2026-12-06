@@ -1,3 +1,5 @@
+> **Archived 2026-12-06.** github-markdown-toc was an old public repo for creating a table of contents in GitHub README files (last commit 2022-12-25). Archived because it is unused; the current tooling is the workspace docs renderer (Egoushka/workspace, ws docs render).
+
 gh-md-toc
 =========
 
